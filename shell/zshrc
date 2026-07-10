@@ -39,3 +39,8 @@ fi
 if [ -f ~/.zshrc.local ]; then
 	source ~/.zshrc.local
 fi
+
+# Brew
+if command -v brew >/dev/null 2>&1; then
+  eval "$(brew shellenv zsh)"
+fi

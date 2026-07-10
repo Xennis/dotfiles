@@ -18,7 +18,15 @@ alias untar='tar -xvzf'
 # Ubuntu only
 if command -v apt-get > /dev/null; then
   # System update
-  alias update='sudo apt-get update && sudo apt-get --yes upgrade && sudo apt-get autoremove && sudo snap refresh && npm install -g npm firebase-tools@latest opencode-ai@latest'
+  alias update='sudo apt-get update &&
+    sudo apt-get --yes upgrade &&
+    sudo apt-get --yes autoremove &&
+    sudo snap refresh &&
+    brew update &&
+    brew upgrade &&
+    brew upgrade --cask &&
+    brew autoremove &&
+    npm install -g npm firebase-tools@latest opencode-ai@latest @openchamber/web@latest'
 fi
 
 # macOS only

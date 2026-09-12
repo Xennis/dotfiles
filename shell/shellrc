@@ -25,8 +25,7 @@ if command -v apt-get > /dev/null; then
     brew update &&
     brew upgrade &&
     brew upgrade --cask &&
-    brew autoremove &&
-    npm install -g npm firebase-tools@latest'
+    brew autoremove'
 fi
 
 # macOS only

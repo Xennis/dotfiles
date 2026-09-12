@@ -59,6 +59,10 @@ set_terminal_title() {
 # Source
 ###############################################################################
 
+if [ -f /home/linuxbrew/.linuxbrew/bin/brew ]; then
+    eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+fi
+
 
 if [ -f ~/.shellrc.local ]; then
     source ~/.shellrc.local

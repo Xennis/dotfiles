@@ -22,10 +22,10 @@ if command -v apt-get > /dev/null; then
     sudo apt-get --yes upgrade &&
     sudo apt-get --yes autoremove &&
     sudo snap refresh &&
-    brew update &&
-    brew upgrade &&
-    brew upgrade --cask &&
-    brew autoremove'
+    NONINTERACTIVE=1 brew update &&
+    NONINTERACTIVE=1 brew upgrade &&
+    NONINTERACTIVE=1 brew upgrade --cask &&
+    NONINTERACTIVE=1 brew autoremove'
 fi
 
 # macOS only

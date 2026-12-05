@@ -8,7 +8,7 @@ cd ~/dotfiles
 ./setup.sh
 ```
 
-Clone plugins
+[Install oh-my-zsh](https://ohmyz.sh/#install). Then clone plugins
 ```
 git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
 ```

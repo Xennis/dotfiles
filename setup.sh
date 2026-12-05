@@ -110,7 +110,6 @@ declare -a FILES_TO_SYMLINK=(
 
   'git/gitconfig'
 
-  'shell/oh-my-zsh'
   'shell/shellrc'
   'shell/zshrc'
 
